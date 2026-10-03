@@ -26,5 +26,5 @@ Then look at the response and ask yourselve:
 Github copilot is exceptional in most of these questions because of it's ability to read your files, write files, add packages, version control and a ton more awesome features, but the overall idea stay's the same.
 
 ## Building The Engine
-### 0. [Defining the project](https://github.com/RicoLViviers/maige)
+### 0. [Defining the project](https://github.com/RicoLViviers/maige/wiki/0.-Defining-the-project)
 ### 1. [Creating the window](https://github.com/RicoLViviers/maige/wiki/Creating-the-Window)
