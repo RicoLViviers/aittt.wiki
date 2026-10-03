@@ -15,7 +15,7 @@ Ask your favourite AI the following question:
 Make a game engine that supports cross-platform, it should be 2D and 3D, support mouse, keyboard, gamepads, joysticks and whatever other inputs there may be.
 ```
 
-Then look at the response and think for yourselves:
+Then look at the response and ask yourselve:
 * Does it compile?
 * Does it actually run and give the results you were expecting?
 * Is it's architecture coherent?
@@ -26,4 +26,5 @@ Then look at the response and think for yourselves:
 Github copilot is exceptional in most of these questions because of it's ability to read your files, write files, add packages, version control and a ton more awesome features, but the overall idea stay's the same.
 
 ## Building The Engine
+### 0. [Defining the project](https://github.com/RicoLViviers/maige)
 ### 1. [Creating the window](https://github.com/RicoLViviers/maige/wiki/Creating-the-Window)
